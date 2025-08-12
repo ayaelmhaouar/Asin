@@ -1,0 +1,527 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Bannière Tailwind</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+
+</head>
+<!-- <body class="bg-gray-100" > -->
+    <body >
+    <!-- Navbar -->
+   <nav class="bg-white">
+  <div class="max-w-7xl mx-auto px-7 lg:px-12">
+    <br />
+    <div class="flex justify-between h-20 items-center">
+      <!-- Left Section -->
+      <div class="flex items-center space-x-10">
+        <a href="index.html" class="text-2xl font-bold text-gray-900">
+          <img src="./assets/Logo.png" class="w-16 h-16" alt="Logo" />
+        </a>
+
+        <div class="hidden md:flex space-x-6 text-lg">
+          <!-- Secteurs -->
+          <div class="relative group">
+            <button class="hover:text-[#52E3A7] flex items-center font-medium">
+              Secteurs
+              <img src="./assets/down.png" class="w-4 h-4 ml-1" alt="Dropdown Arrow" />
+            </button>
+            <!-- Dropdown Menu -->
+            <div class="absolute z-50 shadow-lg rounded-md mt-3 w-56 group-hover:block border border-gray-200 bg-gray-900 text-white opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-all duration-300">
+              <div class="p-4">
+                <!-- Santé Section -->
+                <a href="sante.html" class="block text-white font-semibold bg-blue-500 px-3 py-2 rounded-lg flex items-center space-x-2">
+                  <span>Santé →</span>
+                </a>
+                <div class="mt-2 space-y-2">
+                  <a href="sante-enjeux.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/Enjeux_Icon.png" alt="Enjeux Icon" class="w-5 h-5" />
+                    <span>Enjeux</span>
+                  </a>
+                  <a href="sante-cibles.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/cible_icon.png" alt="Cibles Icon" class="w-5 h-5" />
+                    <span>Cibles</span>
+                  </a>
+                  <a href="sante-formations.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/Forrmation.png" alt="Formations Icon" class="w-5 h-5" />
+                    <span>Formations</span>
+                  </a>
+                </div>
+
+                <hr class="border-gray-700 my-3" />
+
+                <!-- Industrie Section -->
+                <a href="industrie.html" class="block text-white font-semibold bg-green-500 px-3 py-2 rounded-lg flex items-center space-x-2">
+                  <span>Industrie →</span>
+                </a>
+                <div class="mt-2 space-y-2">
+                  <a href="industrie-enjeux.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/Enjeux_Icon.png" alt="Enjeux Icon" class="w-5 h-5" />
+                    <span>Enjeux</span>
+                  </a>
+                  <a href="industrie-cibles.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/cible_icon.png" alt="Cibles Icon" class="w-5 h-5" />
+                    <span>Cibles</span>
+                  </a>
+                  <a href="industrie-formations.html" class="flex items-center space-x-2 text-gray-300 hover:text-white">
+                    <img src="./assets/Forrmation.png" alt="Formations Icon" class="w-5 h-5" />
+                    <span>Formations</span>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Solutions -->
+          <div class="relative group">
+            <button class="hover:text-[#52E3A7] flex items-center font-medium">
+              Solutions
+              <img src="./assets/down.png" class="w-4 h-4 ml-1" alt="Dropdown Arrow" />
+            </button>
+            <div class="absolute left-0 mt-2 w-80 group-hover:block border border-gray-200 bg-gray-900 text-white shadow-lg rounded-md opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-300 z-50">
+              <div class="p-4">
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <h3 class="bg-[#1E90FF] text-white px-3 py-1 rounded-md text-sm font-semibold">Sécurité →</h3>
+                    <ul class="mt-2 space-y-1 text-sm">
+                      <li><a href="radioprotection.html">Radioprotection</a></li>
+                      <li><a href="physique-medicale.html">Physique médicale</a></li>
+                      <li><a href="securite-irm.html">Sécurité IRM</a></li>
+                      <li><a href="bureau-etudes.html">Bureau d’études</a></li>
+                      <li><a href="radon.html">Radon</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="bg-green-600 text-white px-3 py-1 rounded-md text-sm font-semibold">Qualité →</h3>
+                    <ul class="mt-2 space-y-1 text-sm">
+                      <li><a href="certifications.html">Certifications / Labels</a></li>
+                      <li><a href="qual-imagerie.html">Qual'Imagerie</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="bg-blue-500 text-white px-3 py-1 rounded-md text-sm font-semibold">Performance →</h3>
+                    <ul class="mt-2 space-y-1 text-sm">
+                      <li><a href="exo.html">EXO</a></li>
+                      <li><a href="rse.html">RSE</a></li>
+                    </ul>
+                  </div>
+                  <div>
+                    <h3 class="bg-green-500 text-white px-3 py-1 rounded-md text-sm font-semibold">Solutions digitales →</h3>
+                    <ul class="mt-2 space-y-1 text-sm">
+                      <li><a href="abgx.html">ABGX</a></li>
+                      <li><a href="mydu.html">My DU</a></li>
+                    </ul>
+                  </div>
+                </div>
+                <div class="mt-4 p-3 bg-gradient-to-r from-blue-400 to-green-400 text-white text-sm rounded-md">
+                  <a href="solutions.html" class="block text-center">Toutes nos solutions →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Formations -->
+          <div class="relative group">
+            <button class="hover:text-[#52E3A7] flex items-center font-medium">
+              Formations
+              <img src="./assets/down.png" class="w-4 h-4 ml-1" alt="Dropdown Arrow" />
+            </button>
+            <div class="absolute left-0 mt-2 w-80 group-hover:block border border-gray-200 bg-gray-900 text-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-300 z-50">
+              <div class="p-4">
+                <div class="grid grid-cols-2 gap-6">
+                  <div>
+                    <h3 class="text-white font-semibold">Radioprotection</h3>
+                    <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                  </div>
+                  <div>
+                    <h3 class="text-white font-semibold">PCR</h3>
+                    <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                  </div>
+                  <div>
+                    <h3 class="text-white font-semibold">Prévention des risques</h3>
+                    <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                  </div>
+                  <div>
+                    <h3 class="text-white font-semibold">Qualité</h3>
+                    <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                  </div>
+                  <div>
+                    <h3 class="text-white font-semibold">Pluridisciplinaires</h3>
+                    <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                  </div>
+                </div>
+                <div class="mt-4 p-3 bg-gradient-to-r from-blue-400 to-green-400 text-white text-sm rounded-md">
+                  <a href="formations.html" class="block text-center">Toutes nos formations →</a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Ressources -->
+          <div class="relative group">
+            <button class="hover:text-[#52E3A7] flex items-center font-medium">
+              Ressources
+              <img src="./assets/down.png" class="w-4 h-4 ml-1" alt="Dropdown Arrow" />
+            </button>
+            <div class="absolute left-0 mt-2 w-80 group-hover:block border border-gray-200 bg-gray-900 text-white shadow-lg rounded-lg opacity-0 invisible group-hover:opacity-100 group-hover:visible transition-opacity duration-300 z-50">
+              <div class="p-4">
+                <div class="grid grid-cols-2 gap-6">
+                  <a href="blog.html" class="flex items-start gap-2">
+                    <img src="./assets/Blog_icon.png" class="w-6 h-6" alt="Blog Icon" />
+                    <div>
+                      <h3 class="text-white font-semibold">Blog</h3>
+                      <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                    </div>
+                  </a>
+                  <a href="studycases.html" class="flex items-start gap-2">
+                    <img src="./assets/case-study.png" class="w-6 h-6" alt="Study Icon" />
+                    <div>
+                      <h3 class="text-white font-semibold">Studycases</h3>
+                      <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                    </div>
+                  </a>
+                  <a href="outils.html" class="flex items-start gap-2">
+                    <img src="./assets/outils.png" class="w-6 h-6" alt="Tools Icon" />
+                    <div>
+                      <h3 class="text-white font-semibold">Outils ASCND</h3>
+                      <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                    </div>
+                  </a>
+                  <a href="webinar.html" class="flex items-start gap-2">
+                    <img src="./assets/Forrmation.png" class="w-6 h-6" alt="Webinar Icon" />
+                    <div>
+                      <h3 class="text-white font-semibold">Webinar</h3>
+                      <p class="text-gray-400 text-sm">Lorem Ipsum is simply dummy</p>
+                    </div>
+                  </a>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Asis -->
+          <div class="relative group">
+            <button class="hover:text-[#52E3A7] flex items-center font-medium">
+              Asis
+              <img src="./assets/down.png" class="w-4 h-4 ml-1" alt="Dropdown Arrow" />
+            </button>
+            <div class="absolute hidden bg-white shadow-lg rounded-md mt-3 w-48 group-hover:block">
+              <a href="asis-option1.html" class="block px-4 py-2 hover:bg-gray-100">Option 1</a>
+              <a href="asis-option2.html" class="block px-4 py-2 hover:bg-gray-100">Option 2</a>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Right Section -->
+      <div class="flex items-center space-x-6">
+        <a href="contact.html" class="hover:scale-110 transition-transform">
+          <img src="./assets/message.png" class="w-8 h-8" alt="Chat Icon" />
+        </a>
+        <a href="panier.html" class="hover:scale-110 transition-transform">
+          <img src="./assets/shopping-cart.png" class="w-8 h-8" alt="Cart Icon" />
+        </a>
+        <a href="profil.html" class="hover:scale-110 transition-transform">
+          <img src="./assets/user.png" class="w-8 h-8" alt="Contact Icon" />
+        </a>
+        <button onclick="toggleMenu()" class="md:hidden text-gray-700 text-2xl">☰</button>
+      </div>
+    </div>
+
+    <!-- Mobile Menu -->
+    <div id="mobile-menu" class="hidden md:hidden bg-white shadow-lg">
+      <div class="px-6 py-4 space-y-4 text-lg">
+        <a href="secteurs.html" class="block text-gray-700 hover:text-blue-600">Secteurs</a>
+        <a href="solutions.html" class="block text-gray-700 hover:text-blue-600">Solutions</a>
+        <a href="formations.html" class="block text-gray-700 hover:text-blue-600">Formations</a>
+        <a href="sante.html" class="block text-gray-700 hover:text-blue-600">Santé</a>
+        <a href="ressources.html" class="block text-gray-700 hover:text-blue-600">Ressources</a>
+        <a href="asis.html" class="block text-gray-700 hover:text-blue-600">Asis</a>
+      </div>
+    </div>
+  </div>
+</nav>
+
+
+   
+    <!-- Section de la bannière -->
+    <div class="flex flex-col items-center justify-center min-h-min space-y-6">
+        <!-- Bannière -->
+        <div class="w-3/4 bg-white rounded-lg shadow-lg py-16 flex items-center justify-center">
+            <h1 class="text-4xl font-bold text-gray-900">Bannière</h1>
+        </div>
+
+        <!-- Texte en dessous -->
+        <div class="text-center">
+            <p class="text-xl text-gray-700 font-semibold">Pour la protection de vos</p>
+            <p class="text-2xl font-bold text-gray-900">
+                <span class="text-blue-500">patients & travailleurs</span>
+            </p>
+        </div>
+
+        <!-- Bouton -->
+        <button class="mt-4 px-6 py-3 bg-black text-white rounded-full flex items-center space-x-2 shadow-lg hover:bg-gray-800 transition">
+            <span>Découvrir</span>
+            <span class="ml-2">➡️</span>
+        </button>
+    </div>
+    <div class="relative bg-sky-500 text-white py-6 px-6 overflow-hidden text-center py-10">
+<h2 class="text-6xl font-extrabold text-white drop-shadow-lg">
+    industrie
+            </h2>
+    </div>
+            <div class="w-3/4 bg-white rounded-lg p-10 flex flex-col w-full h-full items-center">
+        
+                <!-- Image à gauche -->
+                <div class="w-full md:w-1/2">
+                    <img src="assets/med.png" alt="Médecins" class="rounded-lg shadow-md">
+                </div>
+        
+                <!-- Texte à droite -->
+                <div class="w-full md:w-1/2 p-6">
+                    <h2 class="text-3xl font-bold text-gray-900"> <span class="text-blue-500">
+                        Vos enjeux</span></h2>
+                    <p class="text-gray-700 mt-4">
+                        Nos prestations sont élaborées et étudiées pour répondre aux exigences contenues dans le code de la santé publique. Nous participons de manière active à l’optimisation des doses en accord avec la démarche ALARA (As Low As Reasonably Achievable).
+
+                        Nos équipes de conseil en physique médicale sont également à votre écoute en cas d’exposition accidentelle d’un patient ou d’un embryon/fœtus d’une patiente à travers l’estimation de la dose reçue et les démarches vis-à-vis des autorités compétentes..
+                    </p>
+                   
+                    <button class="mt-6 px-6 py-3 border-2 border-blue-500 text-blue-500 rounded-full hover:bg-blue-500 hover:text-white transition">
+                        Demande de renseignements →
+                    </button>
+                </div>
+            </div>
+    <section class="text-center py-10">
+        
+        
+        <div class="relative bg-sky-500 text-white py-6 px-6 overflow-hidden">
+    <h2 class="text-6xl font-extrabold text-white drop-shadow-lg">
+        Notre volonté : vous apporter une réponse concrète
+                </h2>
+       
+        <h4 class="mb-12">Lorem Ipsum is simply dummy text of the printing and typesetting industry.</h4>
+       
+        <div class="p-6 mt-6">
+            
+            <div class="flex space-x-6 justify-center" id="row1">
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+         
+            <img src="./assets/doo.jpg" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-wihte-600">dentistes</h3>
+    
+    </div>
+    <!-- Card 2 -->
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+            <img src="./assets/imarige.png" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-wihte-600">Imagerie Médicale</h3>
+     
+    </div>
+    <!-- Card 3 -->
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+            
+            <img src="./assets/laborat.jpg" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-wihte-600">Médecine nucléaire</h3>
+        
+    </div>
+    </div>
+    </div>
+    </div>
+    <section class="text-center py-10">
+        
+        
+        <div class="relative bg-white text-white py-6 px-6 overflow-hidden">
+    <h2 class="text-6xl font-extrabold text-sky-500 drop-shadow-lg">
+        Nos solutions
+                </h2>
+       
+        <h4 class="mb-12">Lorem ipsum dolor sit amet consectetur adipisicing elit.</h4>
+       
+        <div class="p-6 mt-6">
+            <!-- First Row of Cards -->
+            <div class="flex space-x-6 justify-center" id="row1">
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+         
+            <img src="./assets/Radioactive.png" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-black"> Radioprotection</h3>
+        <button class="mt-6 px-6 py-3 bg-sky-500 text-white font-medium rounded-lg hover:bg-[#52e3a7] transition duration-300">
+            En savoir plus ➜
+        </button>
+    
+    </div>
+    <!-- Card 2 -->
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+            <img src="./assets/irm.png" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-black">sécurité IRM</h3>
+        <button class="mt-6 px-6 py-3 bg-sky-500 text-white font-medium rounded-lg hover:bg-[#52e3a7] transition duration-300">
+            En savoir plus ➜
+        </button>
+     
+    </div>
+    <!-- Card 3 -->
+    <div class="card">
+        <div class="bg-gray-100 p-6 rounded-lg relative">
+            
+            <img src="./assets/Radioactive.png" alt="Icon" class="mx-auto">
+        </div>
+        <h3 class="mt-4 text-lg font-bold text-black">Physique médical</h3>
+        <button class="mt-6 px-6 py-3 bg-sky-500 text-white font-medium rounded-lg hover:bg-[#52e3a7] transition duration-300">
+            En savoir plus ➜
+        </button>
+    </div>
+    </div>
+    </div>
+    </div>
+    </section>
+    <section>
+        <div class="max-w-2xl mx-auto p-6  bg-sky-500 rounded-lg shadow-md">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4"></h2>
+        
+            <div class="space-y-4">
+          <div class="max-w-2xl mx-auto p-6 bg-white rounded-lg shadow-md">
+            <h2 class="text-2xl font-bold text-gray-800 mb-4"></h2>
+        
+            <div class="space-y-4">
+                <!-- Question 1 -->
+                <div class="border-b border-gray-300">
+                    <button class="accordion-btn w-full text-left py-3 px-4 flex justify-between items-center text-lg font-medium text-gray-700 hover:text-blue-500 transition">
+                 01Analyse & Diagnostic
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="accordion-content hidden px-4 pb-3 text-gray-600">
+                        The moon is visible during the day because it reflects sunlight, just like at night.
+                    </div>
+                </div>
+        
+                <!-- Question 2 -->
+                <div class="border-b border-gray-300">
+                    <button class="accordion-btn w-full text-left py-3 px-4 flex justify-between items-center text-lg font-medium text-gray-700 hover:text-blue-500 transition">
+                        02Conception & Adaptation
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="accordion-content hidden px-4 pb-3 text-gray-600">
+                        The sky appears blue due to the scattering of sunlight by Earth's atmosphere.
+                    </div>
+                </div>
+        
+                <!-- Question 3 -->
+                <div class="border-b border-gray-300">
+                    <button class="accordion-btn w-full text-left py-3 px-4 flex justify-between items-center text-lg font-medium text-gray-700 hover:text-blue-500 transition">
+                        04Suivi & optimisation
+                        <span class="icon">+</span>
+                    </button>
+                    <div class="accordion-content hidden px-4 pb-3 text-gray-600">
+                        Earth weighs approximately 5.97 × 10^24 kilograms.
+                    </div>
+                </div>
+            </div>
+        </div>
+        
+      </body>
+      </html>
+    </section>
+    
+    <div class="w-3/4 bg-white rounded-lg p-10 flex flex-col w-full h-full items-center">
+        
+       
+
+        <!-- Texte à droite -->
+        <div class="w-full md:w-1/2 p-6">
+            <h2 class="text-3xl font-bold text-gray-900"> Par nos <span class="text-blue-500">experts</span></h2>
+            <p class="text-gray-700 mt-4">
+                Nos prestations sont élaborées et étudiées pour répondre aux exigences contenues dans le code de la santé publique. Nous participons de manière active à l’optimisation des doses en accord avec la démarche ALARA (As Low As Reasonably Achievable).
+            </p>
+            <p class="text-gray-700 mt-4">
+                Nos équipes de conseil en physique médicale sont également à votre écoute en cas d’exposition accidentelle d’un patient ou d’un embryon/fœtus d’une patiente à travers l’estimation de la dose reçue et les démarches vis-à-vis des autorités compétentes.
+            </p>
+           
+        </div>
+  
+     <!-- Image à gauche -->
+     <div class="w-full md:w-1/2">
+        <img src="assets/medcien.jpg" alt="Médecins" class="rounded-lg shadow-md">
+    </div>
+</div>
+<footer class="relative py-10 bg-gray-900 overflow-hidden">
+    <!-- Gradient and glowing effects -->
+    <div class="absolute inset-0 -z-10">
+        <div class="absolute inset-0 w-full h-full bg-gradient-to-r from-teal-400 via-blue-500 to-purple-500 opacity-20 blur-[120px]"></div>
+        <div class="absolute top-10 left-1/3 w-96 h-96 bg-blue-400 opacity-30 rounded-full blur-3xl"></div>
+        <div class="absolute bottom-10 right-1/4 w-80 h-80 bg-purple-500 opacity-30 rounded-full blur-3xl"></div>
+    </div>
+
+    <div class="container mx-auto px-6 md:px-12 lg:px-20 relative z-10">
+        <div class="flex flex-wrap justify-between">
+            <div>
+                <h2 class="text-2xl font-bold text-white">Asis</h2>
+                <p class="mt-2 text-gray-400">1 rue du Vair, 54520 Laxou</p>
+                <p class="text-gray-400">+33 9 00 00 00 00</p>
+                <p class="text-gray-400">contact@asis.fr</p>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white">Suivez nos dernières actualités</h3>
+                <div class="mt-2 flex items-center">
+                    <input type="email" placeholder="Indiquez votre adresse e-mail" 
+                        class="p-2 rounded-l bg-gray-800 bg-opacity-40 text-white border border-gray-600 placeholder-gray-300 backdrop-blur-md">
+                    <button class="px-4 py-2 bg-blue-600 text-white rounded-r hover:bg-blue-500 transition">S'inscrire →</button>
+                </div>
+            </div>
+        </div>
+
+        <div class="mt-10 grid grid-cols-2 md:grid-cols-4 gap-6 text-gray-400">
+            <div>
+                <h3 class="text-lg font-semibold text-white">Nos solutions</h3>
+                <ul class="mt-2 space-y-1">
+                    <li>Radio protection & Contrôles</li>
+                    <li>Physique médicale</li>
+                    <li>Sécurité IRM</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white">Notre expertise</h3>
+                <ul class="mt-2 space-y-1">
+                    <li>Vos enjeux</li>
+                    <li>Nos solutions</li>
+                    <li>Nos experts</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white">Ressources</h3>
+                <ul class="mt-2 space-y-1">
+                    <li>Blog</li>
+                    <li>Webinar</li>
+                    <li>Outils Asis</li>
+                </ul>
+            </div>
+            <div>
+                <h3 class="text-lg font-semibold text-white">Informations utiles</h3>
+                <ul class="mt-2 space-y-1">
+                    <li>Politique de confidentialité</li>
+                    <li>Mentions légales</li>
+                </ul>
+            </div>
+        </div>
+
+        <div class="mt-10 text-center border-t border-gray-700 pt-6 text-gray-400">
+            <p>© 2025 Asis</p>
+        </div>
+    </div>
+</footer>
+
+
+
+  
+
+</body>
+</html>
